@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr. Fiction — Capsule Wardrobe Essentials</title>
+  <meta name="description" content="Mr. Fiction — Thoughtfully designed capsule wardrobe essentials. Fewer, better clothes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧥</text></svg>" />
+</head>
+<body>
+
+  <!-- Announcement bar -->
+  <div class="announce">Free shipping on orders over $75 · New Autumn Capsule just dropped</div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="brand">MR.&nbsp;FICTION</a>
+      <ul class="nav-links">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#capsule">The Capsule</a></li>
+        <li><a href="#lookbook">Lookbook</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+          Cart <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+    <ul class="mobile-menu" id="mobileMenu">
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#capsule">The Capsule</a></li>
+      <li><a href="#lookbook">Lookbook</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-media">
+      <img src="https://sspark.genspark.ai/cfimages?u1=Qx%2BJMD%2BAdyRvSeQKEr9zXI0VxWeKKNCDpJwVsKBuxxQVPQinKUvwqlMmlHm6aVYMjS4XDJyxhrwlCb%2FuMvC9JCsruL1fQ8ABHUdDlZJqEm8LmDxbsQVV7AJBID2HPPjce1TurOO%2BIV%2BRc2VtP9W5rFJWUnuaP4UaPw6FV%2F4uqyCu2g%3D%3D&u2=iroqNUlA14%2BlI%2BcU&width=2560" alt="Minimal capsule wardrobe on a clothing rack" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content container">
+      <p class="hero-kicker">Autumn / Winter '26</p>
+      <h1>Fewer, better<br /><em>clothes.</em></h1>
+      <p class="hero-sub">Twelve timeless pieces. Endless combinations. A wardrobe designed to outlast the season.</p>
+      <div class="hero-cta">
+        <a href="#shop" class="btn btn-solid">Shop the Capsule</a>
+        <a href="#capsule" class="btn btn-ghost">Our Philosophy</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value strip -->
+  <section class="strip">
+    <div class="container strip-inner">
+      <div><span>01</span> Organic &amp; recycled fabrics</div>
+      <div><span>02</span> Made to last 5+ years</div>
+      <div><span>03</span> Carbon-neutral shipping</div>
+      <div><span>04</span> 60-day easy returns</div>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section class="shop section" id="shop">
+    <div class="container">
+      <div class="section-head">
+        <h2>The Essentials</h2>
+        <p>Every piece pairs with every other. That's the point.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="tops">Tops</button>
+        <button class="filter" data-filter="outerwear">Outerwear</button>
+        <button class="filter" data-filter="accessories">Accessories</button>
+      </div>
+      <div class="grid" id="productGrid"><!-- rendered by JS --></div>
+    </div>
+  </section>
+
+  <!-- Capsule philosophy -->
+  <section class="capsule section" id="capsule">
+    <div class="container capsule-inner">
+      <div class="capsule-media">
+        <img src="https://sspark.genspark.ai/cfimages?u1=zdH%2FvOGwzxAFwAHXj3Zdq6hY9Nve6ltZw1z%2FAt3C1Jj%2FZEX%2B4FVz4in0ktYIK6OwucLrC8TniJJHVTHjyO2wGO%2FDjOwGPQG1uIhtEeUadP2Gv9FecV2Tvra6pjffYkFISHWxYCANbb97JV1H8h5rqmj7QVoVr5yOw0gV8D6IhvkU2ZM9jZ5LpHOgCZZ4g%2BZlW6hbwqg%3D&u2=QhierZKO2ZDwgDi6&width=1200" alt="Neatly folded neutral shirts" loading="lazy" />
+      </div>
+      <div class="capsule-copy">
+        <p class="eyebrow">The Capsule Method</p>
+        <h2>A wardrobe that thinks<br />so you don't have to.</h2>
+        <p>Most closets hold 148 items. You wear 20 of them. Mr. Fiction distills your wardrobe down to a dozen essentials — cut from the finest organic cotton, merino, and recycled wool — each designed to work with all the others.</p>
+        <ul class="capsule-list">
+          <li><strong>12 pieces, 40+ outfits.</strong> Muted palettes engineered to mix.</li>
+          <li><strong>Buy once philosophy.</strong> Reinforced seams, pre-shrunk fabrics, lifetime repairs.</li>
+          <li><strong>Season-proof.</strong> Layerable weights for all four seasons.</li>
+        </ul>
+        <a href="#shop" class="btn btn-outline">Build Your Capsule</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lookbook -->
+  <section class="lookbook section" id="lookbook">
+    <div class="container">
+      <div class="section-head">
+        <h2>Lookbook — AW'26</h2>
+        <p>Quiet colors. Loud confidence.</p>
+      </div>
+      <div class="look-grid">
+        <figure class="look">
+          <img src="https://sspark.genspark.ai/cfimages?u1=A2W9CtbmX9IDi9f1MFf%2FswS9owTmh1nTfc%2FAheEfeI84YCKSAGIkvmbjWpckATKzI9JciVjTwgCUYrOewyY%2BBgnIF27%2BhaoWgW6Hav%2B%2BSnerJzWPQJZW&u2=dKK8O%2FYjwrnC6zGL&width=800" alt="Capsule wardrobe arranged by palette" loading="lazy" />
+          <figcaption>The Palette Edit</figcaption>
+        </figure>
+        <figure class="look">
+          <img src="https://sspark.genspark.ai/cfimages?u1=I5KJELrO1ZEGp6N8%2BAxIvnUgG%2F%2B7SjkyLLkobdJvihvvYCI0sGb3jB4u%2BYa5lMpTbBz0gT%2B%2BXY42U6NY4xSMH%2Fu2sbN2t6%2BZVP1jcKSL9wgP9QwbQFDS&u2=2awFUdI17%2BtHwqEN&width=800" alt="Neutral aesthetic clothing rack" loading="lazy" />
+          <figcaption>Neutral Ground</figcaption>
+        </figure>
+        <figure class="look">
+          <img src="https://sspark.genspark.ai/cfimages?u1=mxo1F3dHXl8MHsZc1NG26e9ilRiZC4XGJYDMwmGY3rK7y0QEBt4gI%2FiwG9uDWNDr%2F7pJYFVd5I45SFM4NPt9ptLoX3uF%2Fu0E3dxSBWFIRlm9MHI%2Fr0y0FsG0NIeACBceKFSmV2mE6j1x2TEnkt0kcNKd9pZLKyu4VK3rxra8AwjgFksK05TG%2BGIcwg%3D%3D&u2=%2Bhhnvx0Aap8XDvcY&width=800" alt="Elegant minimal wardrobe display" loading="lazy" />
+          <figcaption>The Quiet Luxe</figcaption>
+        </figure>
+        <figure class="look">
+          <img src="https://sspark.genspark.ai/cfimages?u1=EJdh7Sq76nnQ71gnhNEb4upv70pvobMTDW0yXswObU5nz%2BOZOBn4g7n7Bj6ChBYuPxIzO%2BA0enfKDkYFnwHBi69zAxDAjGRJcEwNJALLqUumBD%2FGep3rk0MsMINVbSyzW%2BoFsaMCxZzZqmvqYr4mVwn7%2Ftu2hInfcfjc34k41%2BMpqA5NAR%2Fms1BB2SJiaA%3D%3D&u2=Pf3vN%2FuUq3IUoQg7&width=800" alt="Elegant wardrobe collection" loading="lazy" />
+          <figcaption>Evening Layers</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / quote -->
+  <section class="about section" id="about">
+    <div class="container about-inner">
+      <blockquote>
+        &ldquo;The best wardrobe is the one you never have to think about.&rdquo;
+      </blockquote>
+      <p class="about-copy">Mr. Fiction was founded on a simple frustration: too many clothes, nothing to wear. We design capsule essentials in small batches, using traceable fabrics and factories we visit ourselves. No seasons chased. No trends followed. Just a small fiction — that getting dressed can be effortless — made true.</p>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter section">
+    <div class="container newsletter-inner">
+      <h2>Join the Fiction.</h2>
+      <p>Early access to drops, styling notes, and 10% off your first capsule.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="your@email.com" required aria-label="Email address" />
+        <button type="submit" class="btn btn-solid">Subscribe</button>
+      </form>
+      <p class="newsletter-msg" id="newsletterMsg"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="brand">MR.&nbsp;FICTION</p>
+        <p>Fewer, better clothes.<br />Dhaka · London · Online everywhere.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#shop">All Essentials</a>
+        <a href="#shop">Tops</a>
+        <a href="#shop">Outerwear</a>
+        <a href="#shop">Accessories</a>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="#">Shipping &amp; Returns</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Care Instructions</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Pinterest</a>
+        <a href="#">TikTok</a>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <p>© 2026 Mr. Fiction. All rights reserved. This is a static storefront preview — no real orders are processed.</p>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h3>Your Capsule</h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="cart-total-row"><span>Subtotal</span><strong id="cartTotal">$0.00</strong></div>
+      <button class="btn btn-solid btn-block" id="checkoutBtn">Checkout — Preview</button>
+      <p class="cart-note">Shipping &amp; taxes calculated at checkout.</p>
+    </div>
+  </aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
